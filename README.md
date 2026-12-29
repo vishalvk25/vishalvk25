@@ -1,4 +1,4 @@
-# Hi, I'm Vishal Kawade 👋
+# Vishal Kawade
 
 **AI developer and web platform engineer · Pune, India**
 
@@ -16,5 +16,5 @@ I build web platforms and AI workflows that teams actually use. 10 years across 
 - React and Vue front ends, API integrations
 - Web performance: caching, LCP, TTFB
 
-## Need guidance?
-Stuck on WordPress, performance or an AI workflow? [Message me on LinkedIn](https://www.linkedin.com/in/vishal-kawade-390a05116/). Happy to point you in the right direction.
+## Guidance
+For guidance on WordPress, web performance or AI workflows, you are welcome to [message me on LinkedIn](https://www.linkedin.com/in/vishal-kawade-390a05116/).
